@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="30" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">CONTROLLED ARCHITECTURE ABLATION · UNTOUCHED TEST PPL (LOWER = BETTER)</text>
+
+  <!-- Bars -->
+  <!-- GPT-2 -->
+  <text x="22" y="64" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">A · GPT-2 Baseline (250M)</text>
+  <rect x="210" y="50" width="275" height="18" rx="4" fill="#334155"/>
+  <text x="493" y="64" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">22.11</text>
+
+  <!-- MLA -->
+  <text x="22" y="96" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">C · DeepSeek MLA (6.4× KV)</text>
+  <rect x="210" y="82" width="260" height="18" rx="4" fill="#0ea5e9"/>
+  <text x="478" y="96" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">21.51</text>
+
+  <!-- LLaMA -->
+  <text x="22" y="128" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">B · LLaMA Block (250M)</text>
+  <rect x="210" y="114" width="236" height="18" rx="4" fill="#6366f1"/>
+  <text x="454" y="128" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600">20.41</text>
+
+  <!-- Final 903.7M -->
+  <text x="22" y="160" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Final · Full 903.7M Tokens</text>
+  <rect x="210" y="146" width="175" height="18" rx="4" fill="#14b8a6"/>
+  <text x="394" y="160" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">16.17 ★</text>
+
+  <!-- Bottom callout -->
+  <rect x="22" y="176" width="536" height="24" rx="6" fill="#111827"/>
+  <text x="32" y="192" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">16k Medical BPE: "thrombocytopenia" = 1 tok (GPT-2: 7)  |  PubMedQA: 66.9% clean</text>
+</svg>

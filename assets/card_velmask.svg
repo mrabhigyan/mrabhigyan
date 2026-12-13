@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="30" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">ZERO-TRUST BROWSER SANDBOX · LIVE AT VELMASK.COM/TOOLS</text>
+
+  <!-- Tool pills grid (2 rows x 5 cols) -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">
+    <rect x="22" y="48" width="158" height="34" rx="7" fill="#131c31" stroke="#1e293b"/>
+    <text x="101" y="69">AI PII Redactor</text>
+
+    <rect x="191" y="48" width="182" height="34" rx="7" fill="#131c31" stroke="#1e293b"/>
+    <text x="282" y="69">QR / UPI Scam Check</text>
+
+    <rect x="384" y="48" width="174" height="34" rx="7" fill="#131c31" stroke="#1e293b"/>
+    <text x="471" y="69">PDF &amp; EXIF Scrubber</text>
+
+    <rect x="22" y="92" width="174" height="34" rx="7" fill="#131c31" stroke="#1e293b"/>
+    <text x="109" y="113">Screenshot Redactor</text>
+
+    <rect x="207" y="92" width="166" height="34" rx="7" fill="#131c31" stroke="#1e293b"/>
+    <text x="290" y="113">Fingerprint Audit</text>
+
+    <rect x="384" y="92" width="174" height="34" rx="7" fill="#131c31" stroke="#1e293b"/>
+    <text x="471" y="113">SHA-256 &amp; Link Clean</text>
+  </g>
+
+  <text x="24" y="154" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+    <tspan fill="#2dd4bf" font-weight="700">100% Client-Side Execution</tspan> — files never leave RAM; outbound traffic blocked by browser CSP
+  </text>
+
+  <rect x="22" y="176" width="536" height="24" rx="6" fill="#111827"/>
+  <text x="32" y="192" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">Content-Security-Policy: connect-src 'none'  |  Playwright Zero-Network Verified</text>
+</svg>
