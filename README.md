@@ -7,11 +7,11 @@
 <p>
   <a href="mailto:singhabhigyankumar@gmail.com"><img src="https://img.shields.io/badge/Email-singhabhigyankumar%40gmail.com-4f46e5?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email"/></a>&nbsp;
   <a href="https://linkedin.com/in/abhigyan-kumar-singh-102455214"><img src="https://img.shields.io/badge/LinkedIn-Abhigyan_Kumar_Singh-0a66c2?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://velmask.com/"><img src="https://img.shields.io/badge/Live_Platform-velmask.com-0d9488?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="Velmask"/></a>&nbsp;
+  <a href="https://velmask.com/tools/"><img src="https://img.shields.io/badge/Live_Platform-velmask.com%2Ftools-0d9488?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="Velmask"/></a>&nbsp;
   <a href="https://github.com/mrabhigyan/evalforge-mcp"><img src="https://img.shields.io/badge/MCP_%26_RL_Evals-EvalForge--MCP-d97706?style=flat-square&logo=docker&logoColor=white" height="26" alt="EvalForge-MCP"/></a>
 </p>
 
-<sub><b>BIT Mesra (IT, 7.98 CGPA)</b> · <b>TIH @ ISI Kolkata Research Intern (Grade: Excellent, 26/30)</b> · <b>IIT Indore CSE Security Research</b> · <b>Founder @ Indratos</b></sub>
+<sub><b>BIT Mesra (IT, 7.98 CGPA)</b> · <b>TIH @ ISI Kolkata Research Intern (Performance Grade: Excellent)</b> · <b>IIT Indore CSE Security Research</b> · <b>Founder @ Indratos</b></sub>
 
 </div>
 
@@ -64,7 +64,7 @@
 #### 🔒 [Velmask — Live Zero-Trust Privacy Platform](https://github.com/mrabhigyan/velmask-privacy-tools)
 <a href="https://velmask.com/tools/"><img src="./assets/card_velmask.svg" width="100%" alt="Velmask Offline Privacy Suite"/></a>
 
-- Engineered and launched **[velmask.com](https://velmask.com/)**, featuring **10+ offline client-side security & AI Prompt PII-Redaction tools** (`velmask.com/tools`) plus an Android Hardware Keystore & TURN-relayed WebRTC voice stack preventing P2P IP leaks.
+- Engineered and launched **[velmask.com/tools](https://velmask.com/tools/)**, featuring **10+ offline client-side security & AI Prompt PII-Redaction tools** plus an Android Hardware Keystore & TURN-relayed WebRTC voice stack preventing P2P IP leaks.
 - Runs 100% client-side in browser RAM — architecturally incapable of exfiltrating user payloads, locked down via zero-inline `CSP: Trusted Types; connect-src 'none'`, TLS 1.3, and HSTS preload.
 - Continuously verified with automated **Playwright** zero-network exfiltration assertions.
 
