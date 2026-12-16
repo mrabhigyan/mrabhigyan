@@ -1,82 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="55%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0b1f2a"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="52%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#091d26"/>
     </linearGradient>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6366f1"/>
-      <stop offset="50%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#14b8a6"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="18%" cy="20%" r="45%">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    <radialGradient id="glow1" cx="15%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="85%" cy="80%" r="45%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    <radialGradient id="glow2" cx="86%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glow1)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glow2)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 
-  <!-- Top accent bar -->
-  <rect x="48" y="34" width="76" height="4" rx="2" fill="url(#accent)"/>
-  <text x="136" y="40" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" letter-spacing="1.6">ML &amp; LLM SYSTEMS ENGINEERING</text>
+  <!-- Top eyebrow & verified pedigree pills -->
+  <rect x="44" y="33" width="68" height="4" rx="2" fill="url(#accent)"/>
+  <text x="124" y="39" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">AI / ML, RL VERIFIERS &amp; SECURITY SYSTEMS</text>
 
-  <!-- Name & Title -->
-  <text x="48" y="96" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Abhigyan Kumar Singh</text>
-  <text x="48" y="132" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">
-    Pretraining From Scratch  <tspan fill="#38bdf8">·</tspan>  Transformer Internals (RoPE, SwiGLU, DeepSeek MLA)  <tspan fill="#38bdf8">·</tspan>  RL Post-Training (GRPO)
+  <rect x="646" y="21" width="268" height="26" rx="13" fill="#0d1526" stroke="#334155" stroke-width="1"/>
+  <circle cx="663" cy="34" r="4" fill="#10b981"/>
+  <text x="675" y="38" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600">ISI KOLKATA TIH · EXCELLENT (26/30)</text>
+
+  <rect x="926" y="21" width="230" height="26" rx="13" fill="#0d1526" stroke="#334155" stroke-width="1"/>
+  <circle cx="943" cy="34" r="4" fill="#38bdf8"/>
+  <text x="955" y="38" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600">FOUNDER · INDRATOS / VELMASK</text>
+
+  <!-- Name & Frontier Engineering Pillars -->
+  <text x="44" y="98" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Abhigyan Kumar Singh</text>
+  <text x="44" y="133" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="400">
+    LLM Pretraining From Scratch  <tspan fill="#38bdf8">·</tspan>  DeepSeek MLA &amp; RoPE  <tspan fill="#38bdf8">·</tspan>  GRPO RL &amp; Reward Red-Teaming  <tspan fill="#38bdf8">·</tspan>  Sandboxed MCP Verifiers
   </text>
 
-  <!-- 4 Proof-of-Work Metric Cards -->
-  <!-- Card 1 -->
-  <g transform="translate(48, 168)">
-    <rect width="262" height="96" rx="12" fill="#0d1321" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2"/>
-    <rect x="0" y="0" width="4" height="96" rx="2" fill="#6366f1"/>
-    <text x="20" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">903.7M</text>
-    <text x="124" y="34" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600">TOKENS</text>
-    <text x="20" y="58" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">47M Biomedical LM From Scratch</text>
-    <text x="20" y="77" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Custom 16k BPE · Test PPL 16.17</text>
+  <!-- 5 Proof-of-Work Metric Cards -->
+  <!-- Card 1: MedSLM -->
+  <g transform="translate(44, 170)">
+    <rect width="211" height="114" rx="12" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#6366f1"/>
+    <text x="18" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800">903.7M</text>
+    <text x="114" y="34" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">TOKENS</text>
+    <text x="18" y="60" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">47M Biomedical LM</text>
+    <text x="18" y="80" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2">From Scratch · Test PPL 16.17</text>
+    <text x="18" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2">Custom 16k BPE · PubMedQA</text>
   </g>
 
-  <!-- Card 2 -->
-  <g transform="translate(328, 168)">
-    <rect width="262" height="96" rx="12" fill="#0d1321" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2"/>
-    <rect x="0" y="0" width="4" height="96" rx="2" fill="#38bdf8"/>
-    <text x="20" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">6.4×</text>
-    <text x="92" y="34" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600">SMALLER KV</text>
-    <text x="20" y="58" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">DeepSeek-V2 MLA Implementation</text>
-    <text x="20" y="77" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">1,024 → 160 floats/tok/layer</text>
+  <!-- Card 2: DeepSeek MLA -->
+  <g transform="translate(269, 170)">
+    <rect width="211" height="114" rx="12" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#38bdf8"/>
+    <text x="18" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800">6.4×</text>
+    <text x="84" y="34" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">SMALLER KV</text>
+    <text x="18" y="60" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">DeepSeek-V2 MLA Study</text>
+    <text x="18" y="80" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2">Controlled 250M Ablation</text>
+    <text x="18" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2">1,024 → 160 floats/tok/lyr</text>
   </g>
 
-  <!-- Card 3 -->
-  <g transform="translate(608, 168)">
-    <rect width="262" height="96" rx="12" fill="#0d1321" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2"/>
-    <rect x="0" y="0" width="4" height="96" rx="2" fill="#14b8a6"/>
-    <text x="20" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">83.1%</text>
-    <text x="105" y="34" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600">3.5× SAFER</text>
-    <text x="20" y="58" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Clinical OCR + GRPO RL Suite</text>
-    <text x="20" y="77" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">7-Attack Reward Red-Teaming</text>
+  <!-- Card 3: EvalForge-MCP -->
+  <g transform="translate(494, 170)">
+    <rect width="211" height="114" rx="12" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#f59e0b"/>
+    <text x="18" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800">20/20</text>
+    <text x="98" y="34" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">HACKS CAUGHT</text>
+    <text x="18" y="60" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">EvalForge-MCP Sandbox</text>
+    <text x="18" y="80" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2">6 MCP Tools · 17 AST Rules</text>
+    <text x="18" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2">Docker --network=none · RL</text>
   </g>
 
-  <!-- Card 4 -->
-  <g transform="translate(888, 168)">
-    <rect width="264" height="96" rx="12" fill="#0d1321" fill-opacity="0.88" stroke="#1e293b" stroke-width="1.2"/>
-    <rect x="0" y="0" width="4" height="96" rx="2" fill="#a855f7"/>
-    <text x="20" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" font-weight="700">0 Bytes</text>
-    <text x="126" y="34" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600">EXFILTRATED</text>
-    <text x="20" y="58" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Velmask Offline Privacy Suite</text>
-    <text x="20" y="77" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">10 Live Tools · connect-src 'none'</text>
+  <!-- Card 4: Clinical OCR + GRPO RL -->
+  <g transform="translate(719, 170)">
+    <rect width="211" height="114" rx="12" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#10b981"/>
+    <text x="18" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800">83.1%</text>
+    <text x="98" y="34" fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">3.5× SAFER</text>
+    <text x="18" y="60" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Clinical OCR + GRPO RL</text>
+    <text x="18" y="80" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2">7-Attack Reward Red-Team</text>
+    <text x="18" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2">Dual-Adapter LoRA &lt;3GB GPU</text>
+  </g>
+
+  <!-- Card 5: Velmask -->
+  <g transform="translate(944, 170)">
+    <rect width="212" height="114" rx="12" fill="#0b1120" fill-opacity="0.92" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#a855f7"/>
+    <text x="18" y="34" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800">0 Bytes</text>
+    <text x="116" y="34" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700">EXFILTRATED</text>
+    <text x="18" y="60" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Velmask Privacy Suite</text>
+    <text x="18" y="80" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2">10 Live Zero-Trust Tools</text>
+    <text x="18" y="98" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2">CSP connect-src 'none'</text>
   </g>
 </svg>

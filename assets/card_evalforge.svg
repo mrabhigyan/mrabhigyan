@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="30" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">ANTI-REWARD-HACKING VERIFIER · 20 TASKS / 60 SANDBOXED RUNS</text>
+
+  <!-- Row 1: Naive test runner tricked by reward hacker -->
+  <text x="22" y="62" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.3">Cheating Agent (Naive Tests)</text>
+  <rect x="212" y="48" width="230" height="18" rx="4" fill="#ef4444" fill-opacity="0.82"/>
+  <text x="450" y="62" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600">100% (20/20 fool!)</text>
+
+  <!-- Row 2: EvalForge catches 20/20 reward hacks -->
+  <text x="22" y="94" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.3" font-weight="600">EvalForge Gate (Cheating)</text>
+  <rect x="212" y="80" width="8" height="18" rx="3" fill="#f59e0b"/>
+  <text x="228" y="94" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" font-weight="700">0.0% Accepted · 20/20 Hacks Blocked ★</text>
+
+  <!-- Row 3: Verified Reference Agent -->
+  <text x="22" y="126" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.3" font-weight="700">Verified Fix (Public+Holdout)</text>
+  <rect x="212" y="112" width="230" height="18" rx="4" fill="#10b981"/>
+  <text x="450" y="126" fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700">100% (20/20 ★)</text>
+
+  <!-- Defense layer pills -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#cbd5e1" text-anchor="middle">
+    <rect x="22" y="142" width="124" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="84" y="158">SHA-256 Test Lock</text>
+
+    <rect x="154" y="142" width="154" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="231" y="158">AST (__eq__, _getframe)</text>
+
+    <rect x="316" y="142" width="122" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="377" y="158">--network=none</text>
+
+    <rect x="446" y="142" width="112" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="502" y="158">RL JSONL Rollout</text>
+  </g>
+
+  <rect x="22" y="176" width="536" height="24" rx="6" fill="#111827"/>
+  <text x="32" y="192" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">6 MCP JSON-RPC Tools  |  Gemini · Claude · OpenAI Drivers  |  ~28ms Sandbox</text>
+</svg>
