@@ -8,7 +8,8 @@
   <a href="mailto:singhabhigyankumar@gmail.com"><img src="https://img.shields.io/badge/Email-singhabhigyankumar%40gmail.com-4f46e5?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email"/></a>&nbsp;
   <a href="https://linkedin.com/in/abhigyan-kumar-singh-102455214"><img src="https://img.shields.io/badge/LinkedIn-Abhigyan_Kumar_Singh-0a66c2?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn"/></a>&nbsp;
   <a href="https://velmask.com/tools/"><img src="https://img.shields.io/badge/Live_Platform-velmask.com%2Ftools-0d9488?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="Velmask"/></a>&nbsp;
-  <a href="https://github.com/mrabhigyan/evalforge-mcp"><img src="https://img.shields.io/badge/MCP_%26_RL_Evals-EvalForge--MCP-d97706?style=flat-square&logo=docker&logoColor=white" height="26" alt="EvalForge-MCP"/></a>
+  <a href="https://github.com/mrabhigyan/evalforge-mcp"><img src="https://img.shields.io/badge/MCP_%26_RL_Evals-EvalForge--MCP-d97706?style=flat-square&logo=docker&logoColor=white" height="26" alt="EvalForge-MCP"/></a>&nbsp;
+  <a href="https://github.com/mrabhigyan/xla-pallas-perf-bench"><img src="https://img.shields.io/badge/JAX_%2F_XLA_%2F_Pallas-TPU_Perf_Bench-0284c7?style=flat-square&logo=googlecloud&logoColor=white" height="26" alt="XLA Pallas Perf Bench"/></a>
 </p>
 
 <sub><b>BIT Mesra (IT, 7.98 CGPA)</b> · <b>TIH @ ISI Kolkata Research Intern (Performance Grade: Excellent)</b> · <b>IIT Indore CSE Security Research</b> · <b>Founder @ Indratos</b></sub>
@@ -20,6 +21,20 @@
 ### ⚡ Flagship Systems & Research
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🚀 [XLA-Pallas-Perf-Bench — TPU Kernels, StableHLO Roofline Profiler & Adversarial Verifiers](https://github.com/mrabhigyan/xla-pallas-perf-bench)
+<a href="https://github.com/mrabhigyan/xla-pallas-perf-bench"><img src="./assets/card_xla_pallas.svg" width="62%" alt="XLA Pallas TPU Kernel & StableHLO Roofline Benchmark"/></a>
+
+- **Cloud TPU Mosaic `(8, 128)`-aligned `Pallas` `BlockSpec` kernels**: custom `pallas_fused_rmsnorm` (`FP32` VMEM variance accumulation; `0.00e+00` BF16 error) and 3D-grid DMA-streamed `pallas_block_causal_attention` (`O(1)` VMEM online-softmax without `O(S²)` HBM score materialization; `5.96e-07` error), portable across CPU CI (`interpret=True`) and **Cloud TPU `v5e-1`** (`interpret=False`).
+- **DeepSeek-V2 MLA `W^UK` / `W^UV` matrix-absorbed `jax.jit` decode** (`6.4×` KV cache compression): cuts compiled **XLA HLO FLOPs by `53.4×` (`4.34 -> 0.081 GFLOPs`)**, HBM bytes accessed by **`7.8×`**, and synchronized latency by **`10.84×`**, verified via `cost_analysis()` & `memory_analysis()` against TPU `v5e`/`v5p`/`v6e` ridge points.
+- **6 Adversarial JAX/XLA/Pallas LLM Performance Tasks (18 runs)** catching missing `block_until_ready()` async-dispatch timing bugs, dynamic KV-slice re-JIT thrashing, `exp(-inf - -inf)` causal `NaN`s, and redundant SPMD `all_gather` collectives (`2.49×` FLOP blowup) while blocking **`6/6` reward hacks** via Python `ast` scanning.
+
+<sub><code>JAX / XLA</code> · <code>Pallas (BlockSpec / VMEM)</code> · <code>StableHLO Roofline</code> · <code>Cloud TPU v5e</code> · <code>MLA Matrix Absorption</code> · <code>SPMD lax.psum</code></sub>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -108,6 +123,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/PyTorch_(bf16_%2F_CUDA)-0b1120?style=flat-square&logo=pytorch&logoColor=ee4c2c" height="26" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/JAX_·_XLA_HLO_·_Pallas_(TPU)-0b1120?style=flat-square&logo=googlecloud&logoColor=38bdf8" height="26" alt="JAX XLA Pallas"/>
   <img src="https://img.shields.io/badge/RoPE_·_SwiGLU_·_DeepSeek_MLA-0b1120?style=flat-square" height="26" alt="Transformer Internals"/>
   <img src="https://img.shields.io/badge/Custom_BPE_%26_Decontamination-0b1120?style=flat-square&logo=huggingface&logoColor=ffd21e" height="26" alt="Hugging Face"/>
   <img src="https://img.shields.io/badge/LoRA_%2F_PEFT_·_GRPO_RL-0b1120?style=flat-square" height="26" alt="GRPO RL"/>
