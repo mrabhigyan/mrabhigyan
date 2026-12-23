@@ -5,7 +5,7 @@
 <br/>
 
 <p>
-  <a href="mailto:singhabhigyankumar@gmail.com"><img src="https://img.shields.io/badge/Email-singhabhigyankumar%40gmail.com-4f46e5?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email"/></a>&nbsp;
+  <a href="mailto:singhabhigyan007@gmail.com"><img src="https://img.shields.io/badge/Email-singhabhigyankumar%40gmail.com-4f46e5?style=flat-square&logo=gmail&logoColor=white" height="26" alt="Email"/></a>&nbsp;
   <a href="https://linkedin.com/in/abhigyan-kumar-singh-102455214"><img src="https://img.shields.io/badge/LinkedIn-Abhigyan_Kumar_Singh-0a66c2?style=flat-square&logo=linkedin&logoColor=white" height="26" alt="LinkedIn"/></a>&nbsp;
   <a href="https://velmask.com/tools/"><img src="https://img.shields.io/badge/Live_Platform-velmask.com%2Ftools-0d9488?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="Velmask"/></a>&nbsp;
   <a href="https://github.com/mrabhigyan/evalforge-mcp"><img src="https://img.shields.io/badge/MCP_%26_RL_Evals-EvalForge--MCP-d97706?style=flat-square&logo=docker&logoColor=white" height="26" alt="EvalForge-MCP"/></a>&nbsp;
