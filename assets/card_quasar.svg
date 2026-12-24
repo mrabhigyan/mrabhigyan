@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="29" fill="#fb923c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.1" font-weight="700" letter-spacing="1.0">NO_STD RUST SOROBAN WASM · STELLAR PROTOCOL 30 ("BELL")</text>
+
+  <!-- Architecture Flow Boxes -->
+  <rect x="22" y="45" width="166" height="84" rx="8" fill="#111a2e" stroke="#f97316" stroke-opacity="0.55"/>
+  <text x="105" y="65" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">CAP-0087 PQ AUTH</text>
+  <text x="105" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">FIPS 204 ML-DSA-65</text>
+  <text x="105" y="101" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">3,309B Lattice + Ed25519</text>
+  <text x="105" y="117" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.3" text-anchor="middle">WebAuthn secp256r1</text>
+
+  <rect x="207" y="45" width="166" height="84" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="290" y="65" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">CAP-0084 MUXED</text>
+  <text x="290" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">2^64 W... Accounts</text>
+  <text x="290" y="101" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">1 Contract · 0 Child Deploys</text>
+  <text x="290" y="117" fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.3" text-anchor="middle">Atomic Invoice Settlement</text>
+
+  <rect x="392" y="45" width="166" height="84" rx="8" fill="#111a2e" stroke="#10b981" stroke-opacity="0.55"/>
+  <text x="475" y="65" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">AI AGENT GUARD</text>
+  <text x="475" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">Scoped Session Keys</text>
+  <text x="475" y="101" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">2-of-3 Multi-Oracle Median</text>
+  <text x="475" y="117" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.3" text-anchor="middle">300 bps Circuit Breaker</text>
+
+  <!-- Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.1" fill="#cbd5e1" text-anchor="middle">
+    <rect x="22" y="142" width="130" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="87" y="158">40.7 KB Opt WASM</text>
+
+    <rect x="160" y="142" width="136" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="228" y="158">9 Live Testnet TXs</text>
+
+    <rect x="304" y="142" width="132" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="370" y="158">61.8 KB Rust Core</text>
+
+    <rect x="444" y="142" width="114" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="501" y="158">TypeScript SDK</text>
+  </g>
+
+  <rect x="22" y="176" width="536" height="24" rx="6" fill="#111827"/>
+  <text x="32" y="192" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">DoraHacks Stellar Full Orbit (BUIDL #56169)  |  Verified on Stellar.Expert Testnet</text>
+</svg>

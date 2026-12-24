@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="29" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.0" font-weight="700" letter-spacing="1.0">NEMOTRON-3.5-SUPER-VL · KNASTER-TARSKI CAPABILITY LATTICE</text>
+
+  <!-- 3-Stage Formal Pipeline -->
+  <rect x="22" y="45" width="168" height="84" rx="8" fill="#111a2e" stroke="#8b5cf6" stroke-opacity="0.55"/>
+  <text x="106" y="65" fill="#c4b5fd" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" font-weight="700" text-anchor="middle">1. MULTIMODAL DRIFT</text>
+  <text x="106" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" font-weight="700" text-anchor="middle">Nemotron-3.5-VL 120B</text>
+  <text x="106" y="101" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" text-anchor="middle">Pixel Blueprint + MCP Code</text>
+  <text x="106" y="117" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.3" text-anchor="middle">Nebius Token Factory</text>
+
+  <rect x="206" y="45" width="168" height="84" rx="8" fill="#111a2e" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="290" y="65" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" font-weight="700" text-anchor="middle">2. 4D LATTICE GFP</text>
+  <text x="290" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" font-weight="700" text-anchor="middle">6/6 Theorems Proven</text>
+  <text x="290" y="101" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" text-anchor="middle">C(child) &lt;= C(parent) Meet</text>
+  <text x="290" y="117" fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.3" text-anchor="middle">P_absorb = 0.0000 Markov</text>
+
+  <rect x="390" y="45" width="168" height="84" rx="8" fill="#111a2e" stroke="#10b981" stroke-opacity="0.55"/>
+  <text x="474" y="65" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" font-weight="700" text-anchor="middle">3. RUNTIME POLICY</text>
+  <text x="474" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" font-weight="700" text-anchor="middle">OpenShell &amp; NemoClaw</text>
+  <text x="474" y="101" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" text-anchor="middle">Landlock · seccomp · OCSF</text>
+  <text x="474" y="117" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.3" text-anchor="middle">6-Leaf SHA-256 Merkle</text>
+
+  <!-- Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.1" fill="#cbd5e1" text-anchor="middle">
+    <rect x="22" y="142" width="132" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="88" y="158">0 External Deps</text>
+
+    <rect x="162" y="142" width="132" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="228" y="158">SARIF 2.1.0 Export</text>
+
+    <rect x="302" y="142" width="132" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="368" y="158">WebCrypto Verify</text>
+
+    <rect x="442" y="142" width="116" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="500" y="158">Apache-2.0</text>
+  </g>
+
+  <rect x="22" y="176" width="536" height="24" rx="6" fill="#111827"/>
+  <text x="32" y="192" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">NVIDIA OpenShell &amp; NemoClaw Compiler  |  Live Control Plane on GitHub Pages</text>
+</svg>
