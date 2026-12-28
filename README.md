@@ -20,6 +20,16 @@
 
 ### ⚡ Flagship Systems, Kernels & Research
 
+#### 🔥 Latest Production ML, GPU, Statistical & GitHub Marketplace Releases
+
+| System & Live Repo | Architecture & Domain | Verified Benchmarks & Production Proof |
+| :--- | :--- | :--- |
+| **[`TorchDoctor`](https://github.com/mrabhigyan/torchdoctor)**<br/><sub>PyTorch/LLM AST & Pickle-RCE Scanner</sub> | **`Python AST` · `Pickle VM` · `GitHub Action` · `SARIF 2.1.0` · `MCP`** | **26/26 silent ML, data-leakage, FP16-overflow & autograd VRAM-leak detectors** across `.py` & `.ipynb` + **zero-execution `.pt`/`.pkl` Pickle VM RCE disassembler**, `--fix-diff` surgical auto-patcher, HMAC compliance attestations & reusable CI Action. |
+| **[`AegisML-Ops`](https://github.com/mrabhigyan/aegisml-serving-mlops)**<br/><sub>Feature Store, GBDT & LLM Serving</sub> | **`Feature Store` · `Newton GBDT` · `PagedAttention` · `K8s` · `SOC 2`** | **`100.0%` AS-OF online/offline feature parity** (`300` future-leakage rows blocked), **2-stage GBDT reranker (`ROC-AUC 0.9573`, `NDCG@10 0.9553`)**, **CoW Paged KV-Cache (`5.73×` batch capacity)**, **lossless speculative decode (`3.76×` speedup)**, **`AWQ-INT4` (`3.56×`)** & Zero-Trust K8s OIDC Gateway. |
+| **[`FlashGPU-CUDA-WebGPU`](https://github.com/mrabhigyan/flashgpu-cuda-webgpu)**<br/><sub>CUDA Tensor Cores, C++17 & WebGPU</sub> | **`CUDA (WMMA)` · `C++17` · `WebGPU (WGSL)` · `WebGL2 (GLSL 300 es)`** | **`32 → 1` wavefront tx (`32.0×` XOR shared-memory bank speedup)**, **`33.0×` FlashAttention-2 HBM byte cut**, **`84.6%` NVIDIA A100 Tensor-Core roofline throughput (`11.59×` speedup)**, live WebGPU/WebGL2 shader studio & `6/6` barrier-deadlock/cheat verifier. |
+| **[`CausalPulse (+ ClinCode)`](https://github.com/mrabhigyan/causalpulse-analytics)**<br/><sub>CUPED A/B, Conformal & EMR Audit</sub> | **`CUPED / mSPRT` · `Conformal Forecast` · `ICD-10-CM / DRG` · `OpenXML`** | **`55.8%` CUPED variance cut (`2.26×` sample speedup)**, **`-40.9%` RMSE / `-45.1%` MAPE** split-conformal forecasting (`81.4%` coverage), **16-case EMR `ICD-10-CM`/`MS-DRG` auditor (`κ = 0.64`)**, and **18-formula `.xlsx` + 4-slide Action-Title `.pptx`** engine. |
+| **[`ArchSpec-AI`](https://github.com/mrabhigyan/archspec-ai-evaluator)**<br/><sub>Zero-Downtime Migration & OpenXML</sub> | **`Strangler-Fig` · `SQLite WAL` · `ECMA-376 (.docx/.xlsx/.pptx)` · `MCP`** | **5-phase dual-write migration simulator (`100.0%` SHA-256 parity across `2,449` events, `0 ms` downtime, `12.11 ms` cutover `p99`)** + automated Word/Excel/PowerPoint executive deliverable auditor & reconstructor (`22.1 → 100.0/100`). |
+
 <table>
 <tr>
 <td colspan="2" valign="top">
@@ -174,5 +184,13 @@
 <p>
   <img src="https://skillicons.dev/icons?i=py,rust,cpp,c,ts,js,fastapi,nextjs,react,tailwind,postgres,sqlite,docker,linux,git&perline=15" alt="Languages and Systems"/>
 </p>
+
+---
+
+### 💼 Enterprise B2B Sprints & Senior AI / ML Systems Contracting (via [Indratos](https://indratos.com))
+
+- **Senior Remote Engineering Roles & Fractional AI/ML Architecture:** Available for high-impact global remote ML Engineer, LLM Inference/Post-Training, GPU/Compiler, Data Science, and Principal Full-Stack/Security roles.
+- **Fixed-Price B2B Engineering Sprints under [Indratos](https://indratos.com):** Custom **Docker-Sandboxed RLVR & MCP Agent Evaluation Harnesses** (`EvalForge-MCP`), **PyTorch/LLM Data-Leakage, Supply-Chain & GPU Roofline Audits** (`TorchDoctor` + `FlashGPU`), and **Zero-Trust SOC 2 / Ed25519 Security Architecture**.
+- **Direct Contact:** **[`singhabhigyankumar@gmail.com`](mailto:singhabhigyankumar@gmail.com)** · **[indratos.com](https://indratos.com)** · **[velmask.com](https://velmask.com)** · **[LinkedIn](https://linkedin.com/in/abhigyan-kumar-singh-102455214)**
 
 <img src="./assets/footer.svg" width="100%" alt="Footer"/>
