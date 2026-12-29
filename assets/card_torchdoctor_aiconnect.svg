@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="580" height="210">
+  <rect width="580" height="210" rx="12" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="22" y="30" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">TENSORPASS AI CONNECT · STATELESS MCP · HARDENING AUDIT</text>
+
+  <!-- Row 1: MCP Design Check -->
+  <text x="22" y="62" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.3" font-weight="600">MCP Design (mcp-check)</text>
+  <rect x="212" y="48" width="215" height="18" rx="4" fill="#0284c7"/>
+  <text x="435" y="62" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">7/7 Calls · 0 Findings ★</text>
+
+  <!-- Row 2: Unit Guard Pen-Test -->
+  <text x="22" y="94" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.3" font-weight="600">Guard Pen-Test (--unit)</text>
+  <rect x="212" y="80" width="215" height="18" rx="4" fill="#6366f1"/>
+  <text x="435" y="94" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">104/104 Attacks Blocked ★</text>
+
+  <!-- Row 3: Live HTTP MCP Pen-Test -->
+  <text x="22" y="126" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.3" font-weight="700">Live MCP Pen-Test (--mcp)</text>
+  <rect x="212" y="112" width="215" height="18" rx="4" fill="#10b981"/>
+  <text x="435" y="126" fill="#34d399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">76/76 + 429 Rate Cap ★</text>
+
+  <!-- Architecture pills -->
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#cbd5e1" text-anchor="middle">
+    <rect x="22" y="142" width="132" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="88" y="158">SEP-2127 Discovery</text>
+
+    <rect x="162" y="142" width="136" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="230" y="158">Ask + Idempotency</text>
+
+    <rect x="306" y="142" width="132" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="372" y="158">checkToolResult()</text>
+
+    <rect x="446" y="142" width="112" height="24" rx="5" fill="#131c31" stroke="#334155"/>
+    <text x="502" y="158">aiconnect.fetch</text>
+  </g>
+
+  <rect x="22" y="176" width="536" height="24" rx="6" fill="#111827"/>
+  <text x="32" y="192" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">Next.js 16 + React 19  |  12 PyTorch/Pickle-RCE Rules  |  5-Locale RTL</text>
+</svg>

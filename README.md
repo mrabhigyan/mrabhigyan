@@ -24,6 +24,7 @@
 
 | System & Live Repo | Architecture & Domain | Verified Benchmarks & Production Proof |
 | :--- | :--- | :--- |
+| **[`TorchDoctor-AIConnect`](https://github.com/mrabhigyan/torchdoctor-aiconnect)** · **[Live Studio](https://mrabhigyan.github.io/torchdoctor-aiconnect/)**<br/><sub>Zero-Key BYOK AI Studio on TensorPass</sub> | **`@tensorpass/aiconnect` · `Streamable HTTP MCP` · `SEP-2127` · `Next.js 16`** | **Zero-key PyTorch, FP16/BF16, leakage, Pickle-RCE & MLA VRAM workbench**: `<AiSearch>` + `<AiChatPanel>` (ask-mode approval, `IDEMPOTENCY_KEY_META`, `checkToolResult()`, 5-locale RTL), in-browser `new OpenAI(client.sdkOptions)` auto-patcher, **`7/7` `mcp-check` (`0` findings)**, **`104/104` unit & `76/76` live HTTP pen-tests**. |
 | **[`TorchDoctor`](https://github.com/mrabhigyan/torchdoctor)** · **[Marketplace](https://github.com/marketplace/actions/torchdoctor-pytorch-llm-bug-pickle-rce-scanner)**<br/><sub>Published on GitHub Marketplace (`v0.3.0`)</sub> | **`Python AST` · `Pickle VM` · `GitHub Marketplace` · `SARIF 2.1.0` · `MCP`** | **Official GitHub Marketplace Action (`v0.3.0`)**: **26/26 silent ML, data-leakage, FP16-overflow & autograd VRAM-leak detectors** across `.py` & `.ipynb` + **zero-execution `.pt`/`.pkl` Pickle VM RCE disassembler**, `--fix-diff` surgical auto-patcher & HMAC compliance attestations. |
 | **[`AegisML-Ops`](https://github.com/mrabhigyan/aegisml-serving-mlops)**<br/><sub>Feature Store, GBDT & LLM Serving</sub> | **`Feature Store` · `Newton GBDT` · `PagedAttention` · `K8s` · `SOC 2`** | **`100.0%` AS-OF online/offline feature parity** (`300` future-leakage rows blocked), **2-stage GBDT reranker (`ROC-AUC 0.9573`, `NDCG@10 0.9553`)**, **CoW Paged KV-Cache (`5.73×` batch capacity)**, **lossless speculative decode (`3.76×` speedup)**, **`AWQ-INT4` (`3.56×`)** & Zero-Trust K8s OIDC Gateway. |
 | **[`FlashGPU-CUDA-WebGPU`](https://github.com/mrabhigyan/flashgpu-cuda-webgpu)**<br/><sub>CUDA Tensor Cores, C++17 & WebGPU</sub> | **`CUDA (WMMA)` · `C++17` · `WebGPU (WGSL)` · `WebGL2 (GLSL 300 es)`** | **`32 → 1` wavefront tx (`32.0×` XOR shared-memory bank speedup)**, **`33.0×` FlashAttention-2 HBM byte cut**, **`84.6%` NVIDIA A100 Tensor-Core roofline throughput (`11.59×` speedup)**, live WebGPU/WebGL2 shader studio & `6/6` barrier-deadlock/cheat verifier. |
@@ -32,16 +33,28 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-#### 🚀 [XLA-Pallas-Perf-Bench — Cloud TPU Kernels, StableHLO Roofline Profiler & Adversarial Verifiers](https://github.com/mrabhigyan/xla-pallas-perf-bench)
-<a href="https://github.com/mrabhigyan/xla-pallas-perf-bench"><img src="./assets/card_xla_pallas.svg" width="62%" alt="XLA Pallas TPU Kernel & StableHLO Roofline Benchmark"/></a>
+#### 🚀 [XLA-Pallas-Perf-Bench — Cloud TPU Kernels & StableHLO Roofline](https://github.com/mrabhigyan/xla-pallas-perf-bench)
+<a href="https://github.com/mrabhigyan/xla-pallas-perf-bench"><img src="./assets/card_xla_pallas.svg" width="100%" alt="XLA Pallas TPU Kernel & StableHLO Roofline Benchmark"/></a>
 
 - **Cloud TPU Mosaic `(8, 128)`-aligned `Pallas` `BlockSpec` kernels**: custom `pallas_fused_rmsnorm` (`FP32` VMEM variance accumulation; `0.00e+00` BF16 error) and 2D VREG-accumulated `pallas_block_causal_attention` (`O(1)` VMEM online-softmax without `O(S²)` HBM score materialization; `5.96e-07` error), portable across CPU CI (`interpret=True`) and **Cloud TPU `v5e-1`** (`interpret=False`).
-- **DeepSeek-V2 MLA `W^UK` / `W^UV` matrix-absorbed `jax.jit` decode** (`6.4×` KV cache compression): cuts compiled **XLA HLO FLOPs by `53.4×` (`4.34 -> 0.081 GFLOPs`)**, HBM bytes accessed by **`7.8×`**, and synchronized latency by **`10.8×–29.2×`**, verified via `cost_analysis()` & `memory_analysis()` against TPU `v5e`/`v5p`/`v6e` ridge points ([Live Colab TPU Notebook](https://colab.research.google.com/github/mrabhigyan/xla-pallas-perf-bench/blob/main/notebooks/Colab_TPU_v5e_Benchmark.ipynb)).
-- **6 Adversarial JAX/XLA/Pallas LLM Performance Tasks (18 runs)** catching missing `block_until_ready()` async-dispatch timing bugs, dynamic KV-slice re-JIT thrashing, `exp(-inf - -inf)` causal `NaN`s, and redundant SPMD `all_gather` collectives (`2.49×` FLOP blowup) while blocking **`6/6` reward hacks** via Python `ast` scanning.
+- **DeepSeek-V2 MLA `W^UK` / `W^UV` matrix-absorbed `jax.jit` decode** (`6.4×` KV cache compression): cuts compiled **XLA HLO FLOPs by `53.4×` (`4.34 -> 0.081 GFLOPs`)**, HBM bytes by **`7.8×`**, and synchronized latency by **`10.8×–29.2×`** ([Live Colab TPU Notebook](https://colab.research.google.com/github/mrabhigyan/xla-pallas-perf-bench/blob/main/notebooks/Colab_TPU_v5e_Benchmark.ipynb)).
+- **6 Adversarial JAX/XLA/Pallas Kernel Verifiers (18 runs)** catching missing `block_until_ready()`, dynamic KV-slice re-JIT thrashing, causal `NaN`s, and redundant SPMD `all_gather` (`2.49×` FLOP blowup) while blocking **`6/6` AST cheats**.
 
-<sub><code>JAX / XLA</code> · <code>Pallas (BlockSpec / VMEM)</code> · <code>StableHLO Roofline</code> · <code>Cloud TPU v5e / v6e</code> · <code>MLA Matrix Absorption</code> · <code>SPMD lax.psum</code></sub>
+<sub><code>JAX / XLA</code> · <code>Pallas (BlockSpec / VMEM)</code> · <code>StableHLO Roofline</code> · <code>Cloud TPU v5e / v6e</code> · <code>MLA Absorption</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚡ [TorchDoctor AI Studio — Zero-Key BYOK AI & Stateless MCP Workbench](https://github.com/mrabhigyan/torchdoctor-aiconnect)
+<a href="https://mrabhigyan.github.io/torchdoctor-aiconnect/"><img src="./assets/card_torchdoctor_aiconnect.svg" width="100%" alt="TorchDoctor AI Studio TensorPass AI Connect & Hardening Audit"/></a>
+
+- **Full-Stack `@tensorpass/aiconnect` (`v0.1.30`) Workbench** ([Live Browser Studio](https://mrabhigyan.github.io/torchdoctor-aiconnect/) + [Live Portfolio `<aiconnect-chat>`](https://mrabhigyan.github.io)): runs 12 PyTorch/FP16/leakage/Pickle-RCE detectors & DeepSeek-MLA VRAM roofline tools on each visitor's own AI Wallet, TensorPass, or OpenRouter account with zero server API keys.
+- **Stateless Streamable HTTP MCP (`/api/mcp`) + SEP-2127 Discovery**: `/mcp/server-card` (`application/mcp-server-card+json`) & `/.well-known/ai-catalog.json`, ask-mode tool approval + `IDEMPOTENCY_KEY_META` deduplication, `checkToolResult()` guard enforcement, IPv6 `/64` rate limiting, and `new OpenAI(client.sdkOptions)` over `aiconnect.fetch`.
+- **Verified Clean Under TensorPass Hardening**: **`7/7` live tool calls (`0` findings)** in `mcp-check.mjs`, **`104/104`** in `pentest.mjs --unit`, and **`76/76`** in live HTTP `pentest.mjs --mcp`.
+
+<sub><code>@tensorpass/aiconnect</code> · <code>Streamable HTTP MCP</code> · <code>SEP-2127</code> · <code>Next.js 16 / React 19</code> · <code>aiconnect.fetch</code></sub>
 
 </td>
 </tr>
@@ -157,6 +170,7 @@
 
 | Upstream / Ecosystem | Contribution & Live Proof | Stack & Verified Impact |
 | :--- | :--- | :--- |
+| **[`tensorpass/aiconnect`](https://github.com/tensorpass/aiconnect)**<br/><sub>(`TensorPass` BYOK AI SDK & MCP)</sub> | **[PR #2053](https://github.com/tensorpass/aiconnect/pull/2053)** (`#2041`) · **[PR #2046](https://github.com/tensorpass/aiconnect/pull/2046)** (`#1910`) · **[Issue #2045](https://github.com/tensorpass/aiconnect/issues/2045)** · **Reviews ([#2035](https://github.com/tensorpass/aiconnect/pull/2035), [#2026](https://github.com/tensorpass/aiconnect/pull/2026))** | **`TypeScript (Node 26)` · `React 19` · `CommonMark` · `MCP`**<br/>Implemented CommonMark §6.2 left-flanking star-rating & footnote handling in `answerInline.ts` (`2,719/2,719` tests, `<2.7 ms` on 16k-char adversarial inputs), updated self-hosted Web Components docs (`0.1.28+` `aiconnect-mcp.js` & attachments), uncovered an enum-first `maxLength` bug in `aiconnect-hardening`, and reviewed contributor PRs. |
 | **[`commaai/opendbc`](https://github.com/commaai/opendbc/pull/4247)**<br/><sub>(`openpilot` Automotive Safety)</sub> | **[PR #4247](https://github.com/commaai/opendbc/pull/4247)** — *Fuzz outgoing `CarController` TX messages against `panda` safety* | **`C (MISRA C:2012)` · `Python` · `CAN Bus`**<br/>Built 100 Hz CAN TX fuzzer (`test_panda_safety_tx_fuzzy`) across **192 vehicle platforms** (`305` route tests, `100%` safety branch coverage); uncovered & patched **Ford Maverick/Mach-E (`ford.h`)** curvature speed-lag and **Volkswagen MEB** ISO lateral-jerk wind-down bugs. |
 | **[`cognizant-ai-labs/agentic-web`](https://github.com/cognizant-ai-labs/agentic-web/pull/372)**<br/><sub>(Open Agentic Web / Neuro SAN)</sub> | **[PR #372](https://github.com/cognizant-ai-labs/agentic-web/pull/372)** · **[VerdictSLA Live](https://mrabhigyan.github.io/verdict-sla/)** · **[Source](https://github.com/mrabhigyan/verdict-sla)** | **`JavaScript` · `Multi-Agent Neuro SAN` · `SHA-256`**<br/>Deterministic sweep-line outage SLA credit auditor across 8 Cloud/AI contracts + browser multi-agent network passing **`100%` (`0 FAIL, 0 WARN`)** of Open Agentic Web MVP 0.3 conformance checks. |
 | **[`Bodhan-AI/Bodhan-AI-Cookbook`](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook/pull/42)**<br/><sub>(Multimodal Indic AI)</sub> | **[PR #42](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook/pull/42)** & **[Issue #34](https://github.com/Bodhan-AI/Bodhan-AI-Cookbook/issues/34)** — *Exam Paper Reader & Voice Digital Scribe* | **`Python` · `OCR / TTS / STT` · `Streamlit`**<br/>End-to-end multimodal accessibility pipeline (`indic-ocr` → `indic-translate` → `indic-speak` / `indic-transcribe`) + breaking `/v1/chat/completions` API migration diagnosis across 4 official notebooks. |
